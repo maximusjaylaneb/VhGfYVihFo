@@ -1,0 +1,26 @@
+import random
+
+# Generate a random sequence of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Print the numbers in descending order
+numbers.sort(reverse=True)
+print(numbers)
+
+# Calculate the sum of the numbers
+total = sum(numbers)
+print("Total:", total)
+
+# Check if the total is even or odd
+if total % 2 == 0:
+    print("The total is even")
+else:
+    print("The total is odd")
+
+# Generate a random floating point number
+float_number = random.uniform(1.0, 10.0)
+print("Random float number:", float_number)
+
+# Create a dictionary with random keys and values
+dictionary = {random.choice(['a', 'b', 'c']): random.randint(1, 10) for _ in range(3)}
+print("Dictionary:", dictionary)
